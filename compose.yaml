@@ -1,0 +1,10 @@
+services:
+  monitor-bot:
+    build: .
+    restart: always
+    stop_grace_period: 10s
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+      - CHAT_ID=${CHAT_ID}

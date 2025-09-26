@@ -1,0 +1,16 @@
+check_interval: 300   # интервал проверки в секундах
+
+checks:
+  ip_change: true
+
+  disk_usage:
+    enabled: true
+    threshold: 90   # % использования
+
+  memory_usage:
+    enabled: true
+    threshold: 90   # % использования
+
+  cpu_load:
+    enabled: true
+    threshold: 90   # % загрузки
